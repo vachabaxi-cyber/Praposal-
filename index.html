@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Vinay ❤️</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    text-align:center;
+    color:white;
+}
+
+.container{
+    padding:20px;
+    max-width:800px;
+    margin:auto;
+}
+
+.photo{
+    width:280px;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1{
+    margin-top:20px;
+    font-size:3rem;
+}
+
+.message{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin:30px 0;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    margin:10px;
+}
+
+.yes{
+    background:white;
+    color:#ff4f81;
+    font-weight:bold;
+}
+
+#result{
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<!-- Replace photo.jpg with your uploaded photo -->
+<img src="photo.jpg" class="photo" alt="Our Photo">
+
+<h1>❤️ Vinay Mandaliya ❤️</h1>
+
+<div class="message">
+    Every moment with you feels special.
+    Thank you for being my happiness, my strength, and my best friend.
+    <br><br>
+    No matter where life takes us, my favorite place will always be beside you.
+    <br><br>
+    Today I want to ask you something from my heart...
+</div>
+
+<h2>Will you stay with me forever? 💍❤️</h2>
+
+<button class="yes" onclick="yesClick()">YES ❤️</button>
+
+<div id="result"></div>
+
+</div>
+<script>
+function yesClick(){
+    document.getElementById("result").innerHTML =
+    "💖 I Love You Vinay, Today, Tomorrow & Forever 💖";
+}
+</script>
+</body>
+</html>
